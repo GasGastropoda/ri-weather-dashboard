@@ -62,6 +62,18 @@ I tried to request data for 1895 through 2025, but the data set returned June 19
 
 
 ## How the charts improved
+| BEFORE | CHANGES |
+| --- | --- |
+| [First draft of chart 1](progress/01_chart1_first_draft.png) | long title, crowded year labels, faint trendline |
+| [Unreadable record label](progress/02_chart1_unreadable_label.png) | finding added as the title, record label was unreadable with red fill |
+| [Orange trendline](progress/03_chart1_orange_trendline.png) | trendline was made orange, removed the fill from the label |
+| [Date axis bug in chart 2](progress/04_chart2_date_axis_bug.png) | excel spaced the bars as a timeline. needed to change axis to text |
+| [Pivot table](progress/05_chart3_pivot_table.png) | 8000+ rows summarized into one row per year |
+| [First version of chart 3](progress/06_chart3_first_version.png) | rounding was corrected, added a degree symbol, changed axis labels |
+
+
+## Problems encountered and their fixes
+
 
 
 
