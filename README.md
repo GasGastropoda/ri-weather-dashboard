@@ -74,6 +74,28 @@ I tried to request data for 1895 through 2025, but the data set returned June 19
 
 ## Problems encountered and their fixes
 
+| PROBLEM | CAUSE | FIX |
+| --- | --- | --- |
+| Chart came out wrong and Excel kept crashing | Selected entire columns instead of just the data | Highlight only exact cells with data |
+| Table covered empty rows | Selected the whole worksheet before CTRL + T | resized the table to fit the data range |
+| Dates appeared as `#####` | Column was too narrow | widened the column |
+| Snowstorm bars were thin lines with big gaps | excel treated the dates as a timeline | Changed the axis type to text |
+| `#SPILL!` error in the YEAR column | Left out the `@` in `[@DATE]`, so the formula grabbed the whole column | corrected to `=YEAR([@DATE])` |
+| Years displayed as dates like 6/27/1905 | new column inherited a date format | changed column format to General |
+| Formula stopped partway down the column | formula didn't fill the whole range | double clicked the fill handle |
+
+## Lessons learned
+- the title should state the finding. "Rhode Island has warmed around 4F since 1895" says so much more than just "Average temperature, 1895-2025".
+- bar charts need to start at zero; line charts don't always have to. A bar's length is its value. Cutting the axis distorts it. A line chart, however, displays change, so zooming in is fine when the axis is properly labeled.
+- report modest trends honestly. The rise in hot days may be small, but its variability tells another story.
+- check even the small numbers. Rounding 10.6 to 11 matters when the whole finding is a 2 day difference.
+
+## Limitations
+- charts 2 and 3 only cover 24 years, which is short for climate trends. Chart 1's 130 year window gives a clearer picture.
+- daily snowfall counts each day, so a storm spanning two days appears as two entries.
+- daily data starts June 17th, 1998 and ends June 13th, 2021, so both years are partial. 
+
+
 
 
 
